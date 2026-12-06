@@ -1,4 +1,4 @@
-# This repository is PUBLIC. Never commit data, plots, notebook outputs or models.
+# This repository is public: never commit data, plots, notebook outputs or trained models.
 plots/
 outputs/
 data/
