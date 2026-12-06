@@ -1,0 +1,21 @@
+# This repository is PUBLIC. Never commit data, plots, notebook outputs or models.
+plots/
+outputs/
+data/
+*.png
+*.pdf
+*.html
+*.root
+*.h5
+*.hdf5
+*.npz
+*.npy
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.parquet
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
